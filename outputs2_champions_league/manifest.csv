@@ -1,0 +1,9 @@
+file,rows,sample_cols
+attacking.csv,176,"serial,player_name,club,position,assists,corner_taken,offsides,dribbles,match_played"
+attempts.csv,546,"serial,player_name,club,position,total_attempts,on_target,off_target,blocked,match_played"
+defending.csv,627,"serial,player_name,club,position,balls_recoverd,tackles,t_won,t_lost,clearance_attempted,match_played"
+disciplinary.csv,584,"serial,player_name,club,position,fouls_committed,fouls_suffered,red,yellow,minutes_played,match_played"
+distributon.csv,608,"serial,player_name,club,position,pass_accuracy,pass_attempted,pass_completed,cross_accuracy,cross_attempted,cross_complted,freekicks_taken,match_played"
+goalkeeping.csv,53,"serial,player_name,club,position,saved,conceded,saved_penalties,cleansheets,punches_made,match_played"
+goals.csv,183,"serial,player_name,club,position,goals,right_foot,left_foot,headers,others,inside_area,outside_areas,penalties,match_played"
+key_stats.csv,747,"player_name,club,position,minutes_played,match_played,goals,assists,distance_covered"
